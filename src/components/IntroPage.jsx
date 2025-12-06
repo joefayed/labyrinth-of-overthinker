@@ -3,6 +3,15 @@ import { useState, useEffect } from 'react';
 import StarryBackground from './StarryBackground';
 import './IntroPage.css';
 
+/**
+ * Renders the introductory page of the application.
+ * This component displays a title, an animated message that progresses with arrow keys,
+ * and a button to start the main experience.
+ *
+ * @param {object} props - The component props.
+ * @param {Function} props.onStart - The function to call when the start button is clicked.
+ * @returns {JSX.Element} The intro page component.
+ */
 const IntroPage = ({ onStart }) => {
   const [isHovered, setIsHovered] = useState(false);
   const [showMessage, setShowMessage] = useState(false);

@@ -1,6 +1,17 @@
 import { motion } from 'framer-motion';
 import PropTypes from 'prop-types';
 
+/**
+ * Renders the player character, a star-like creature.
+ * This component displays the character at a given position and animates it based on whether it is moving or idle.
+ *
+ * @param {object} props - The component props.
+ * @param {object} props.position - The position of the character.
+ * @param {number} props.position.x - The x-coordinate of the character.
+ * @param {number} props.position.y - The y-coordinate of the character.
+ * @param {boolean} props.isMoving - A boolean indicating if the character is currently moving.
+ * @returns {JSX.Element} The star character component.
+ */
 const StarCharacter = ({ position, isMoving }) => {
   const characterVariants = {
     idle: {

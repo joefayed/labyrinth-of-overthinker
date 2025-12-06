@@ -1,6 +1,14 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import PropTypes from 'prop-types';
 
+/**
+ * Renders a bubble animation effect.
+ * This component displays a burst of bubbles originating from the center of the screen.
+ *
+ * @param {object} props - The component props.
+ * @param {boolean} props.isVisible - Controls the visibility of the bubble animation.
+ * @returns {JSX.Element} The bubble animation component.
+ */
 const BubbleAnimation = ({ isVisible }) => {
   // Generate 100 bubbles with random properties
   const bubbles = Array.from({ length: 100 }, (_, i) => ({
