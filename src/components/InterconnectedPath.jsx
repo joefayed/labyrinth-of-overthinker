@@ -1,6 +1,21 @@
 import { motion } from 'framer-motion';
 import PropTypes from 'prop-types';
 
+/**
+ * Renders an animated, curved path between two points.
+ * This component is used to visually connect different "islands" in the UI.
+ *
+ * @param {object} props - The component props.
+ * @param {object} props.startPosition - The starting coordinates of the path.
+ * @param {number} props.startPosition.x - The x-coordinate of the start position.
+ * @param {number} props.startPosition.y - The y-coordinate of the start position.
+ * @param {object} props.endPosition - The ending coordinates of the path.
+ * @param {number} props.endPosition.x - The x-coordinate of the end position.
+ * @param {number} props.endPosition.y - The y-coordinate of the end position.
+ * @param {boolean} props.isRevealed - Determines if the path is fully revealed.
+ * @param {number} props.progress - The progress of the path's animation.
+ * @returns {JSX.Element} The interconnected path component.
+ */
 const InterconnectedPath = ({ startPosition, endPosition, isRevealed, progress }) => {
   // Calculate the path between two islands
   const pathVariants = {

@@ -2,6 +2,22 @@ import { motion } from 'framer-motion';
 import PropTypes from 'prop-types';
 import './ThoughtIsland.css';
 
+/**
+ * Renders a "thought island" component.
+ * This component represents a single thought in the labyrinth, visualized as a glowing bubble.
+ * When active, it displays the thought text.
+ *
+ * @param {object} props - The component props.
+ * @param {string} props.id - The unique identifier for the island.
+ * @param {object} props.position - The position of the island.
+ * @param {number} props.position.x - The x-coordinate of the island.
+ * @param {number} props.position.y - The y-coordinate of the island.
+ * @param {string} props.thought - The text of the thought.
+ * @param {boolean} props.isActive - A boolean indicating if the island is currently active.
+ * @param {boolean} props.isRevealed - A boolean indicating if the island has been revealed.
+ * @param {Function} props.onClick - The function to call when the island is clicked.
+ * @returns {JSX.Element} The thought island component.
+ */
 const ThoughtIsland = ({ id, position, thought, isActive, isRevealed, onClick }) => {
   // Animation variants for the island
   const bubbleVariants = {

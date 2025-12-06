@@ -4,6 +4,12 @@ import './App.css';
 import LabyrinthGame from './components/LabyrinthGame';
 import IntroPage from './components/IntroPage';
 
+/**
+ * The main application component.
+ * It manages the state of the application, switching between the intro page and the main game.
+ *
+ * @returns {JSX.Element} The main application component.
+ */
 function App() {
   const [gameStarted, setGameStarted] = useState(false);
 

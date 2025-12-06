@@ -3,6 +3,12 @@ import { useEffect } from 'react';
 import StarryBackground from './StarryBackground';
 import './EndPage.css';
 
+/**
+ * Renders the end page of the application.
+ * This component displays a heartfelt message with a starry background and animated bubbles.
+ *
+ * @returns {JSX.Element} The end page component.
+ */
 const EndPage = () => {
   const bubbleCount = 50; // Number of bubbles to create
   const bubbles = Array.from({ length: bubbleCount });

@@ -6,6 +6,14 @@ import StarryBackground from './StarryBackground';
 import EndPage from './EndPage';
 import BubbleAnimation from './BubbleAnimation';
 
+/**
+ * Renders the main Labyrinth game component.
+ * This component manages the game state, including player position, island interactions,
+ * and the overall game flow. It orchestrates the rendering of the player, islands, paths,
+ * and background elements.
+ *
+ * @returns {JSX.Element} The Labyrinth game component.
+ */
 const LabyrinthGame = () => {
   // Game state
   const [playerPosition, setPlayerPosition] = useState({ x: 10, y: 50 }); // Start at left side of screen
